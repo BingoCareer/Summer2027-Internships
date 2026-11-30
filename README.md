@@ -35,7 +35,7 @@ legal advice.
 Every open role with H-1B data, not only these internships: https://bingocareer.com
 
 <!-- TABLE_START -->
-Updated 2026-11-29 · 373 roles at 133 employers
+Updated 2026-11-30 · 372 roles at 133 employers
 
 🆕 first found in the last 2 days
 
@@ -58,7 +58,7 @@ Updated 2026-11-29 · 373 roles at 133 employers
 | NVIDIA CORPORATION | Developer Technology Intern, AI - Summer 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/5634974?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
 | NVIDIA CORPORATION | Software Engineering Intern, Simulation Technology - Summer 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/5634960?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
 | SAMSUNG ELECTRONICS AMERICA, INC | Intern, LLM Inference Acceleration Architecture (MoE & Attention–FFN Disaggregation) | San Jose, California, United States | 271 (2024–2026) | [Apply](https://bingocareer.com/go/5715801?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
-| T-MOBILE USA, INC | Summer 2027 Software Engineering Internship | Bellevue, Washington +2 more | 781 (2024–2026) | [Apply](https://bingocareer.com/go/5629552?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
+| T-MOBILE USA, INC | Summer 2027 Software Engineering Internship | Bellevue, Washington +1 more | 781 (2024–2026) | [Apply](https://bingocareer.com/go/5629552?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
 | TIKTOK INC | Client Security & Data Foundation Software Engineer - Intern (TikTok BRIC) - 2027 Start | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/5474590?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
 | ASML US, LP | Internship/Co-Op: AI Engineer | San Diego, CA, USA +1 more | 666 (2024–2026) | [Apply](https://bingocareer.com/go/5482878?utm_source=bingocareer&utm_medium=github) | 2026-11-23 |
 | BENCHLING, INC | Software Engineer, Intern (Summer 2027) | San Francisco, CA | 22 (2024–2026) | [Apply](https://bingocareer.com/go/5424390?utm_source=bingocareer&utm_medium=github) | 2026-11-23 |
@@ -66,7 +66,6 @@ Updated 2026-11-29 · 373 roles at 133 employers
 | FORMFACTOR, INC | AI/ML Engineering Intern | Livermore, CA | 36 (2024–2026) | [Apply](https://bingocareer.com/go/5516152?utm_source=bingocareer&utm_medium=github) | 2026-11-23 |
 | GENENTECH, INC | 2027 Summer Intern - Software Engineer (Robotics) - Lab Automation | South San Francisco | 264 (2024–2026) | [Apply](https://bingocareer.com/go/5479184?utm_source=bingocareer&utm_medium=github) | 2026-11-23 |
 | OSCAR MANAGEMENT CORPORATION | Software Engineering Intern | New York, New York, United States | 33 (2024–2026) | [Apply](https://bingocareer.com/go/5425532?utm_source=bingocareer&utm_medium=github) | 2026-11-23 |
-| T-MOBILE USA, INC | Summer 2027 Software Engineering Intern | Bellevue, Washington | 781 (2024–2026) | [Apply](https://bingocareer.com/go/5505627?utm_source=bingocareer&utm_medium=github) | 2026-11-23 |
 | AMAZON.COM SERVICES LLC | Front-End Engineer Internship – 2027 (US) | US, WA, Seattle | 28,900 (2024–2026) | [Apply](https://bingocareer.com/go/5622398?utm_source=bingocareer&utm_medium=github) | 2026-11-20 |
 | NVIDIA CORPORATION | Accounting AI Solution Engineer Intern - Summer 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/5264100?utm_source=bingocareer&utm_medium=github) | 2026-11-20 |
 | OPUSCLIP INC | AI Research Intern | Mountain View | 16 (2024–2026) | [Apply](https://bingocareer.com/go/5078789?utm_source=bingocareer&utm_medium=github) | 2026-11-20 |
