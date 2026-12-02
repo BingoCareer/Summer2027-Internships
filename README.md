@@ -35,28 +35,45 @@ legal advice.
 Every open role with H-1B data, not only these internships: https://bingocareer.com
 
 <!-- TABLE_START -->
-Updated 2026-12-01 · 377 roles at 133 employers
+Updated 2026-12-02 · 389 roles at 138 employers
 
 🆕 first found in the last 2 days
 
 | Company | Role | Location | H-1B filings | Apply | Posted |
 | --- | --- | --- | --- | --- | --- |
+| BYTEDANCE INC | Software Engineer - Intern (CIS) - 2027 Start | San Jose, California, United States of America +1 more | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/6457160?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
+| TIKTOK INC | 🆕 AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/6456842?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
+| ASML US, LP | Internship - Software Engineer | San Diego, CA, USA +1 more | 666 (2024–2026) | [Apply](https://bingocareer.com/go/6463205?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| BANDWIDTH, INC | 🆕 Data Platform Engineer Intern - Summer 2027 | Raleigh, NC | 17 (2024–2026) | [Apply](https://bingocareer.com/go/6399882?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| GENWORTH NORTH AMERICA CORPORATION | 🆕 Software Engineering Intern | Raleigh, North Carolina | 37 (2024–2026) | [Apply](https://bingocareer.com/go/6494286?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| MOLOCO, INC | 🆕 Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | 102 (2024–2026) | [Apply](https://bingocareer.com/go/6404248?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| MOLOCO, INC | 🆕 Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | 102 (2024–2026) | [Apply](https://bingocareer.com/go/6404273?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| ROBINHOOD MARKETS, INC | 🆕 Enterprise Security Intern (Summer 2027) | Menlo Park, CA | 322 (2024–2026) | [Apply](https://bingocareer.com/go/6392886?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| ROBINHOOD MARKETS, INC | 🆕 Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | 322 (2024–2026) | [Apply](https://bingocareer.com/go/6392987?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| STATE STREET BANK AND TRUST COMPANY | 🆕 Software Engineer Internship - Full-time (Jan - June 2027) | Quincy, Massachusetts | 602 (2024–2026) | [Apply](https://bingocareer.com/go/6478053?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| T-MOBILE USA, INC | 🆕 Summer 2027 AI Platform Engineering Internship | Atlanta, Georgia | 781 (2024–2026) | [Apply](https://bingocareer.com/go/6483700?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
+| T-MOBILE USA, INC | 🆕 Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship | Atlanta, Georgia | 781 (2024–2026) | [Apply](https://bingocareer.com/go/6483714?utm_source=bingocareer&utm_medium=github) | 2026-12-01 |
 | CARESOURCE MANAGEMENT SERVICES, LLC | 🆕 2027 Summer Internship Program - Software Engineer | Remote | 69 (2024–2026) | [Apply](https://bingocareer.com/go/6366915?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | CISCO SYSTEMS, INC | 🆕 Data Engineer I (Intern) - United States | RTP, North Carolina, US | 2,419 (2024–2026) | [Apply](https://bingocareer.com/go/6372313?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | CYBERNETIC LABS INC | 🆕 Software Engineer, Intern | San Francisco | 3 (2025–2026) | [Apply](https://bingocareer.com/go/6298483?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
+| DAIRYLAND POWER COOPERATIVE | 🆕 Intern, Software Engineering | La Crosse, Wisconsin | 1 (2025) | [Apply](https://bingocareer.com/go/6386009?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
+| GOFUNDME, INC | 🆕 Data Science Intern, Summer 2027 | San Francisco, CA | 31 (2024–2026) | [Apply](https://bingocareer.com/go/6418834?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | KLA CORPORATION | 🆕 Engineering AI Analytics for Robotics Intern | Milpitas, CA | 631 (2024–2026) | [Apply](https://bingocareer.com/go/6359816?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | KLA CORPORATION | 🆕 Software Quality Engineering Intern | Milpitas, CA | 631 (2024–2026) | [Apply](https://bingocareer.com/go/6359815?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | NVIDIA CORPORATION | 🆕 Business Operations Innovation Intern, Software and Services Operations – 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/6370579?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | NVIDIA CORPORATION | 🆕 Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/6370580?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | NVIDIA CORPORATION | 🆕 Hardware Applications Engineering Intern, Physical AI – Summer 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/6370598?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
-| ASML US, LP | Internship - Software Engineer | San Diego, CA, USA | 666 (2024–2026) | [Apply](https://bingocareer.com/go/5730599?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
+| SNORKEL AI, INC | 🆕 Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | 35 (2024–2026) | [Apply](https://bingocareer.com/go/6407679?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
+| USABLE MUTUAL INSURANCE COMPANY | 🆕 Federal Employee Program Developer Intern | Little Rock, AR | 9 (2024–2026) | [Apply](https://bingocareer.com/go/6382158?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
+| WEX INC | 🆕 Software Engineer Intern | Illinois - Remote Office | 21 (2024–2026) | [Apply](https://bingocareer.com/go/6381986?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
+| ZALE DELAWARE, INC | 🆕 AWS Developer Intern | Support Center - Akron, OH | 19 (2025–2026) | [Apply](https://bingocareer.com/go/6381865?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
+| ZALE DELAWARE, INC | 🆕 Developer Intern | Support Center - Akron, OH | 19 (2025–2026) | [Apply](https://bingocareer.com/go/6381864?utm_source=bingocareer&utm_medium=github) | 2026-11-30 |
 | ASML US, LP | Internship-Timing and Energy Software | San Diego, CA, USA | 666 (2024–2026) | [Apply](https://bingocareer.com/go/5730598?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
 | BASE POWER, INC | Quantitative Developer Intern | Austin, TX | 13 (2025–2026) | [Apply](https://bingocareer.com/go/262542?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
 | COINBASE, INC | Security Engineer Intern | Hybrid - New York, NY | 298 (2024–2026) | [Apply](https://bingocareer.com/go/5659583?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
 | IXL LEARNING, INC | Software Engineer, Intern | San Mateo, CA | 48 (2024–2026) | [Apply](https://bingocareer.com/go/5670327?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
 | KLA CORPORATION | Software Engineering Intern | Ann Arbor, MI +1 more | 631 (2024–2026) | [Apply](https://bingocareer.com/go/748961?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
-| STATE STREET BANK AND TRUST COMPANY | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts +7 more | 602 (2024–2026) | [Apply](https://bingocareer.com/go/5747444?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
-| ZALE DELAWARE, INC | Software Engineering Intern- Digital Commerce | Support Center - Irving, TX +1 more | 19 (2025–2026) | [Apply](https://bingocareer.com/go/5771216?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
+| STATE STREET BANK AND TRUST COMPANY | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts +6 more | 602 (2024–2026) | [Apply](https://bingocareer.com/go/5747444?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
 | ZIMA INTERNATIONAL, INC DBA DANDY | Summer 2027 Internship - Software Engineering Intern | USA - New York NY | 3 (2024–2025) | [Apply](https://bingocareer.com/go/361467?utm_source=bingocareer&utm_medium=github) | 2026-11-25 |
 | BANDWIDTH, INC | Software Engineer Intern (Accounts) - Summer 2027 | Raleigh, NC | 17 (2024–2026) | [Apply](https://bingocareer.com/go/5666390?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
 | BANDWIDTH, INC | Software Engineer Intern (Billing) - Summer 2027 | Raleigh, NC | 17 (2024–2026) | [Apply](https://bingocareer.com/go/5666389?utm_source=bingocareer&utm_medium=github) | 2026-11-24 |
@@ -139,7 +156,6 @@ Updated 2026-12-01 · 377 roles at 133 employers
 | NOTION LABS, INC | Software Engineering Intern, Frontend (Summer 2027) | New York, New York | 49 (2024–2026) | [Apply](https://bingocareer.com/go/3368017?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | NOTION LABS, INC | Software Engineering Intern, iOS (Summer 2027) | New York, New York | 49 (2024–2026) | [Apply](https://bingocareer.com/go/3368018?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | PARSPEC, INC | Applied AI Engineer Intern | Hybrid - San Mateo, California | 5 (2025–2026) | [Apply](https://bingocareer.com/go/3394614?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
-| SAMSARA INC | Software Engineering Internship - San Francisco | San Francisco - SF9 | 115 (2024–2026) | [Apply](https://bingocareer.com/go/3367750?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | WAYMO LLC | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, California, USA | 506 (2024–2026) | [Apply](https://bingocareer.com/go/3408117?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | PALANTIR TECHNOLOGIES INC | Software Engineer, Internship - Sovereign AI Systems | New York, NY | 292 (2024–2026) | [Apply](https://bingocareer.com/go/3236618?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
 | SHIELD AI, INC | June 2027 Co-Op - Software Engineer Intern | Dallas, Texas | 4 (2024–2026) | [Apply](https://bingocareer.com/go/3281193?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
@@ -153,7 +169,6 @@ Updated 2026-12-01 · 377 roles at 133 employers
 | KLA CORPORATION | Machine Learning Engineer Intern | Milpitas, CA | 631 (2024–2026) | [Apply](https://bingocareer.com/go/121015?utm_source=bingocareer&utm_medium=github) | 2026-11-03 |
 | KNOWBE4, INC | Security Awareness Content Specialist Summer Internship (Hybrid) | Clearwater, Florida | 10 (2025–2026) | [Apply](https://bingocareer.com/go/3025140?utm_source=bingocareer&utm_medium=github) | 2026-11-03 |
 | ROBOFORCE INC | Machine Learning Engineer Intern, AI & Robotics | Milpitas, CA | 20 (2025–2026) | [Apply](https://bingocareer.com/go/3031769?utm_source=bingocareer&utm_medium=github) | 2026-11-03 |
-| TRIMBLE INC | AI Developer Intern | US - CO, Westminster +1 more | 110 (2024–2026) | [Apply](https://bingocareer.com/go/3085019?utm_source=bingocareer&utm_medium=github) | 2026-11-03 |
 | ENTRUST CORPORATION | AI Developer Intern | United States - Shakopee, MN (GHQ) | 5 (2025–2026) | [Apply](https://bingocareer.com/go/2982863?utm_source=bingocareer&utm_medium=github) | 2026-11-02 |
 | FLAGSHIP PIONEERING, INC | Flagship Pioneering ML Internship | Cambridge, MA USA | 9 (2025–2026) | [Apply](https://bingocareer.com/go/2896533?utm_source=bingocareer&utm_medium=github) | 2026-11-02 |
 | KLA CORPORATION | Software Engineer (AI/ML) Intern | Austin, TX | 631 (2024–2026) | [Apply](https://bingocareer.com/go/2958203?utm_source=bingocareer&utm_medium=github) | 2026-11-02 |
@@ -232,7 +247,6 @@ Updated 2026-12-01 · 377 roles at 133 employers
 | BYTEDANCE INC | Production System Engineer Project Intern (Server DevOps) - 2027 Start | San Jose, California, United States of America +1 more | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/374532?utm_source=bingocareer&utm_medium=github) | 2026-10-09 |
 | BYTEDANCE INC | Site Reliability Engineer Intern (Data Infra) - 2027 Summer | San Jose, California, United States of America +1 more | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/374586?utm_source=bingocareer&utm_medium=github) | 2026-10-09 |
 | BYTEDANCE INC | Software Development Engineer Intern (Network Automation) - 2027 Summer | San Jose, California, United States of America | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/374651?utm_source=bingocareer&utm_medium=github) | 2026-10-09 |
-| BYTEDANCE INC | Software Engineer - Intern (CIS) - 2027 Start | Seattle, Washington, United States of America | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/374523?utm_source=bingocareer&utm_medium=github) | 2026-10-09 |
 | BYTEDANCE INC | Software Engineer Intern (AI Infra Compute) - 2027 Summer | Seattle, Washington, United States of America +1 more | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/374618?utm_source=bingocareer&utm_medium=github) | 2026-10-09 |
 | BYTEDANCE INC | Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start | Seattle, Washington, United States of America +1 more | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/374483?utm_source=bingocareer&utm_medium=github) | 2026-10-09 |
 | BYTEDANCE INC | Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer | Seattle, Washington, United States of America +1 more | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/374572?utm_source=bingocareer&utm_medium=github) | 2026-10-09 |
@@ -359,7 +373,6 @@ Updated 2026-12-01 · 377 roles at 133 employers
 | EMERGENT LABS INC | Software Engineering Intern | San Francisco | 1 (2026) | [Apply](https://bingocareer.com/go/653919?utm_source=bingocareer&utm_medium=github) | 2026-09-16 |
 | GECKO ROBOTICS, INC | AI/Machine Learning Engineering Intern | New York City | 8 (2024–2026) | [Apply](https://bingocareer.com/go/278940?utm_source=bingocareer&utm_medium=github) | 2026-09-16 |
 | GECKO ROBOTICS, INC | Full Stack Software Engineering Intern | New York City | 8 (2024–2026) | [Apply](https://bingocareer.com/go/278941?utm_source=bingocareer&utm_medium=github) | 2026-09-16 |
-| KBR WYLE SERVICES LLC | Image Processing Software Engineer Intern | Sioux Falls, South Dakota | 30 (2024–2026) | [Apply](https://bingocareer.com/go/1210139?utm_source=bingocareer&utm_medium=github) | 2026-09-16 |
 | KITWARE, INC | AI Research Internship | Clifton Park, New York | 4 (2025–2026) | [Apply](https://bingocareer.com/go/285206?utm_source=bingocareer&utm_medium=github) | 2026-09-16 |
 | CLEARWATER ANALYTICS, LLC | Quant Developer Intern | Office - New York +3 more | 61 (2024–2026) | [Apply](https://bingocareer.com/go/1211487?utm_source=bingocareer&utm_medium=github) | 2026-09-15 |
 | GECKO ROBOTICS, INC | Software Engineering Intern | Pittsburgh | 8 (2024–2026) | [Apply](https://bingocareer.com/go/278942?utm_source=bingocareer&utm_medium=github) | 2026-09-15 |
@@ -374,13 +387,12 @@ Updated 2026-12-01 · 377 roles at 133 employers
 | DV TRADING LLC | Quantitative Trading Intern - Summer 2027 (DV Equities) | New York | 2 (2026) | [Apply](https://bingocareer.com/go/652692?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | DV TRADING LLC | Software Developer Intern - Summer 2027 (DV Equities) | New York | 2 (2026) | [Apply](https://bingocareer.com/go/652702?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | LYFT, INC | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY +1 more | 209 (2024–2026) | [Apply](https://bingocareer.com/go/32601?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
-| LYFT, INC | Software Engineer Intern, Backend (Summer 2027 - SF) | San Francisco, CA | 209 (2024–2026) | [Apply](https://bingocareer.com/go/32721?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | PARTICLE MEDIA, INC | Nearby AI Internship Program - Engineering Track | Mountain View, California, United States | 49 (2024–2026) | [Apply](https://bingocareer.com/go/217613?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | VEEAM SOFTWARE CORPORATION | AI/ML Intern Summer 2027 | San Jose, CA, USA | 6 (2025–2026) | [Apply](https://bingocareer.com/go/223334?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | BEDROCK ROBOTICS, INC | 2027 Internship Behavior Machine Learning Engineer, World Models | San Francisco, CA | 4 (2024–2026) | [Apply](https://bingocareer.com/go/263068?utm_source=bingocareer&utm_medium=github) | 2026-09-10 |
 | BEDROCK ROBOTICS, INC | 2027 Internship Onboard Infrastructure Engineer, ML Inference | San Francisco, CA | 4 (2024–2026) | [Apply](https://bingocareer.com/go/263066?utm_source=bingocareer&utm_medium=github) | 2026-09-10 |
 | SK HYNIX NAND PRODUCT SOLUTIONS CORP | Software Engineer Intern | San Jose | 187 (2024–2026) | [Apply](https://bingocareer.com/go/4083951?utm_source=bingocareer&utm_medium=github) | 2026-09-10 |
-| TANIUM INC | Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | 9 (2024–2026) | [Apply](https://bingocareer.com/go/304668?utm_source=bingocareer&utm_medium=github) | 2026-09-10 |
+| TANIUM INC | Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | 9 (2024–2026) | [Apply](https://bingocareer.com/go/304668?utm_source=bingocareer&utm_medium=github) | 2026-09-10 |
 | BARNES & THORNBURG LLP | 2027 BT RISE Internship - Information Security | Indianapolis | 4 (2025–2026) | [Apply](https://bingocareer.com/go/636067?utm_source=bingocareer&utm_medium=github) | 2026-09-09 |
 | DV TRADING LLC | AI Engineer Intern - Summer 2027 | Chicago | 2 (2026) | [Apply](https://bingocareer.com/go/652649?utm_source=bingocareer&utm_medium=github) | 2026-09-09 |
 | COINBASE, INC | Machine Learning Engineer Intern | Hybrid - San Francisco, CA | 298 (2024–2026) | [Apply](https://bingocareer.com/go/21052?utm_source=bingocareer&utm_medium=github) | 2026-09-08 |
@@ -409,11 +421,11 @@ Updated 2026-12-01 · 377 roles at 133 employers
 | DV TRADING LLC | Software Engineer Intern - Summer 2027 (DV Commodities) | New York | 2 (2026) | [Apply](https://bingocareer.com/go/652704?utm_source=bingocareer&utm_medium=github) | 2026-08-10 |
 | DV TRADING LLC | Quantitative Risk Intern - Summer 2027 | Chicago | 2 (2026) | [Apply](https://bingocareer.com/go/652690?utm_source=bingocareer&utm_medium=github) | 2026-08-04 |
 | MERCOR.IO CORPORATION | Software Engineer Intern | San Francisco | 48 (2025–2026) | [Apply](https://bingocareer.com/go/288242?utm_source=bingocareer&utm_medium=github) | 2026-08-04 |
-| TEAM BELVEDERE, LLC | Quantitative Trading Intern - Summer 2027 | Chicago, Illinois | 52 (2024–2026) | [Apply](https://bingocareer.com/go/222266?utm_source=bingocareer&utm_medium=github) | 2026-08-04 |
 | YOTTA LABS INC | Research Engineer Intern - AI Systems | United States | 2 (2025) | [Apply](https://bingocareer.com/go/697322?utm_source=bingocareer&utm_medium=github) | 2026-08-02 |
 | AKUNA CAPITAL, LLC | Quantitative Research Intern, Summer 2027 | Chicago, IL | 69 (2024–2026) | [Apply](https://bingocareer.com/go/197053?utm_source=bingocareer&utm_medium=github) | 2026-07-13 |
 | AKUNA CAPITAL, LLC | Software Engineer Intern - Python, Summer 2027 | Chicago, IL | 69 (2024–2026) | [Apply](https://bingocareer.com/go/197066?utm_source=bingocareer&utm_medium=github) | 2026-07-13 |
 | HUDSON RIVER TRADING LLC | Software Engineering Internship (C++ or Python) – Summer 2027 | Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore | 68 (2024–2026) | [Apply](https://bingocareer.com/go/283107?utm_source=bingocareer&utm_medium=github) | 2026-07-13 |
+| LABELBOX, INC | Cyber Security Intern (contract) | San Francisco Bay Area | 31 (2025–2026) | [Apply](https://bingocareer.com/go/213382?utm_source=bingocareer&utm_medium=github) | 2026-07-07 |
 | TOWER RESEARCH CAPITAL LLC | Quantitative Developer Intern - Summer 2027 | New York, Chicago | 75 (2024–2026) | [Apply](https://bingocareer.com/go/222578?utm_source=bingocareer&utm_medium=github) | 2026-07-05 |
 | TOWER RESEARCH CAPITAL LLC | Quantitative Trader/Researcher Intern - Summer 2027 | New York, Chicago | 75 (2024–2026) | [Apply](https://bingocareer.com/go/222590?utm_source=bingocareer&utm_medium=github) | 2026-07-05 |
 | DATABRICKS, INC | Data Science Intern (2027 Start) | Mountain View, California; San Francisco, California | 810 (2024–2026) | [Apply](https://bingocareer.com/go/1484678?utm_source=bingocareer&utm_medium=github) | 2023-08-17 |
