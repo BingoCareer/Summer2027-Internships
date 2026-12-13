@@ -35,7 +35,7 @@ legal advice.
 Every open role with H-1B data, not only these internships: https://bingocareer.com
 
 <!-- TABLE_START -->
-Updated 2026-12-12 · 378 roles at 135 employers
+Updated 2026-12-13 · 377 roles at 135 employers
 
 🆕 first found in the last 2 days
 
@@ -51,8 +51,8 @@ Updated 2026-12-12 · 378 roles at 135 employers
 | T-MOBILE USA, INC | 🆕 Summer 2027 Site Reliability Engineering Intern | Atlanta, Georgia | 781 (2024–2026) | [Apply](https://bingocareer.com/go/7690610?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
 | T-MOBILE USA, INC | Summer 2027 Software Engineering Internship | Atlanta, Georgia +5 more | 781 (2024–2026) | [Apply](https://bingocareer.com/go/7690613?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
 | TOYOTA MOTOR ENGINEERING & MANUFACTURING NORTH AMERICA, INC (TEMA) | 🆕 Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA | 83 (2024–2026) | [Apply](https://bingocareer.com/go/7658592?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
-| ASTRAZENECA PHARMACEUTICALS LP | 🆕 Process Development AI & Data Science Engineering Intern | US – Santa Monica Colorado Avenue – CA | 229 (2024–2026) | [Apply](https://bingocareer.com/go/7544914?utm_source=bingocareer&utm_medium=github) | 2026-12-10 |
-| FORMFACTOR, INC | 🆕 Intern, Automation Software Engineer | Livermore, CA | 36 (2024–2026) | [Apply](https://bingocareer.com/go/7579576?utm_source=bingocareer&utm_medium=github) | 2026-12-10 |
+| ASTRAZENECA PHARMACEUTICALS LP | Process Development AI & Data Science Engineering Intern | US – Santa Monica Colorado Avenue – CA | 229 (2024–2026) | [Apply](https://bingocareer.com/go/7544914?utm_source=bingocareer&utm_medium=github) | 2026-12-10 |
+| FORMFACTOR, INC | Intern, Automation Software Engineer | Livermore, CA | 36 (2024–2026) | [Apply](https://bingocareer.com/go/7579576?utm_source=bingocareer&utm_medium=github) | 2026-12-10 |
 | ASML US, LP | Internship - DevOps AI Engineer | Wilton, CT, USA | 666 (2024–2026) | [Apply](https://bingocareer.com/go/7426163?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
 | BASE POWER, INC | Embedded Software Engineering Intern | Austin, TX | 13 (2025–2026) | [Apply](https://bingocareer.com/go/262543?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
 | BASE POWER, INC | Quantitative Developer Intern | Austin, TX | 13 (2025–2026) | [Apply](https://bingocareer.com/go/262542?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
@@ -179,7 +179,6 @@ Updated 2026-12-12 · 378 roles at 135 employers
 | WAYMO LLC | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, California, USA | 506 (2024–2026) | [Apply](https://bingocareer.com/go/3408117?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | PALANTIR TECHNOLOGIES INC | Software Engineer, Internship - Sovereign AI Systems | New York, NY | 292 (2024–2026) | [Apply](https://bingocareer.com/go/3236618?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
 | SHIELD AI, INC | June 2027 Co-Op - Software Engineer Intern | Dallas, Texas | 4 (2024–2026) | [Apply](https://bingocareer.com/go/3281193?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
-| WESTERN ALLIANCE BANK | Summer 2027 Internship - Columbus, OH - Platform Engineering | Columbus, OH | 71 (2024–2026) | [Apply](https://bingocareer.com/go/3355134?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
 | WESTERN ALLIANCE BANK | Summer 2027 Internship - Dallas, TX - Platform Engineering | Dallas, TX | 71 (2024–2026) | [Apply](https://bingocareer.com/go/3355132?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
 | ETCHED | IA Research Engineer Intern | San Jose | 1 (2025) | [Apply](https://bingocareer.com/go/3144375?utm_source=bingocareer&utm_medium=github) | 2026-11-04 |
 | PALANTIR TECHNOLOGIES INC | Software Engineer, Internship - Data Connectors | New York, NY | 292 (2024–2026) | [Apply](https://bingocareer.com/go/3851664?utm_source=bingocareer&utm_medium=github) | 2026-11-04 |
