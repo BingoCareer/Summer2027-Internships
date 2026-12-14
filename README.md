@@ -35,22 +35,23 @@ legal advice.
 Every open role with H-1B data, not only these internships: https://bingocareer.com
 
 <!-- TABLE_START -->
-Updated 2026-12-13 · 377 roles at 135 employers
+Updated 2026-12-14 · 377 roles at 134 employers
 
 🆕 first found in the last 2 days
 
 | Company | Role | Location | H-1B filings | Apply | Posted |
 | --- | --- | --- | --- | --- | --- |
-| TIKTOK INC | 🆕 Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/7659808?utm_source=bingocareer&utm_medium=github) | 2026-12-12 |
-| TIKTOK INC | 🆕 Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/7659793?utm_source=bingocareer&utm_medium=github) | 2026-12-12 |
-| ASML US, LP | 🆕 Internship-EUV Software Engineer | San Diego, CA, USA | 666 (2024–2026) | [Apply](https://bingocareer.com/go/7667617?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
-| EULERITY, INC | 🆕 Web Development Engineer Intern | New York, New York | 4 (2025–2026) | [Apply](https://bingocareer.com/go/7610379?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
+| GENERAL MOTORS | 2027 Summer Intern – Software Engineer, AV/AI Platform | GM Automation - Sunnyvale - GM Automation - Sunnyvale | 1,383 (2024–2026) | [Apply](https://bingocareer.com/go/120343?utm_source=bingocareer&utm_medium=github) | 2026-12-13 |
+| TIKTOK INC | Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/7659808?utm_source=bingocareer&utm_medium=github) | 2026-12-12 |
+| TIKTOK INC | Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/7659793?utm_source=bingocareer&utm_medium=github) | 2026-12-12 |
+| ASML US, LP | Internship-EUV Software Engineer | San Diego, CA, USA | 666 (2024–2026) | [Apply](https://bingocareer.com/go/7667617?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
+| EULERITY, INC | Web Development Engineer Intern | New York, New York | 4 (2025–2026) | [Apply](https://bingocareer.com/go/7610379?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
 | KLA CORPORATION | Software Engineer Intern | Ann Arbor, MI +1 more | 631 (2024–2026) | [Apply](https://bingocareer.com/go/7664522?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
-| RESCALE, INC | 🆕 Intern - Software Engineer, Agent Platform | Remote (United States) | 6 (2025–2026) | [Apply](https://bingocareer.com/go/7612445?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
-| T-MOBILE USA, INC | 🆕 Summer 2027 FinTech Platforms Software Engineer Internship | Frisco, Texas | 781 (2024–2026) | [Apply](https://bingocareer.com/go/7690614?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
-| T-MOBILE USA, INC | 🆕 Summer 2027 Site Reliability Engineering Intern | Atlanta, Georgia | 781 (2024–2026) | [Apply](https://bingocareer.com/go/7690610?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
+| RESCALE, INC | Intern - Software Engineer, Agent Platform | Remote (United States) | 6 (2025–2026) | [Apply](https://bingocareer.com/go/7612445?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
+| T-MOBILE USA, INC | Summer 2027 FinTech Platforms Software Engineer Internship | Frisco, Texas | 781 (2024–2026) | [Apply](https://bingocareer.com/go/7690614?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
+| T-MOBILE USA, INC | Summer 2027 Site Reliability Engineering Intern | Atlanta, Georgia | 781 (2024–2026) | [Apply](https://bingocareer.com/go/7690610?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
 | T-MOBILE USA, INC | Summer 2027 Software Engineering Internship | Atlanta, Georgia +5 more | 781 (2024–2026) | [Apply](https://bingocareer.com/go/7690613?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
-| TOYOTA MOTOR ENGINEERING & MANUFACTURING NORTH AMERICA, INC (TEMA) | 🆕 Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA | 83 (2024–2026) | [Apply](https://bingocareer.com/go/7658592?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
+| TOYOTA MOTOR ENGINEERING & MANUFACTURING NORTH AMERICA, INC (TEMA) | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA | 83 (2024–2026) | [Apply](https://bingocareer.com/go/7658592?utm_source=bingocareer&utm_medium=github) | 2026-12-11 |
 | ASTRAZENECA PHARMACEUTICALS LP | Process Development AI & Data Science Engineering Intern | US – Santa Monica Colorado Avenue – CA | 229 (2024–2026) | [Apply](https://bingocareer.com/go/7544914?utm_source=bingocareer&utm_medium=github) | 2026-12-10 |
 | FORMFACTOR, INC | Intern, Automation Software Engineer | Livermore, CA | 36 (2024–2026) | [Apply](https://bingocareer.com/go/7579576?utm_source=bingocareer&utm_medium=github) | 2026-12-10 |
 | ASML US, LP | Internship - DevOps AI Engineer | Wilton, CT, USA | 666 (2024–2026) | [Apply](https://bingocareer.com/go/7426163?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
@@ -61,7 +62,6 @@ Updated 2026-12-13 · 377 roles at 135 employers
 | CISCO SYSTEMS, INC | Software Engineer Data & AI I (Intern) – United States | Fulton, Maryland, US | 2,419 (2024–2026) | [Apply](https://bingocareer.com/go/7458093?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
 | CISCO SYSTEMS, INC | Software Engineer Full Stack Backend I (Intern) – United States | Fulton, Maryland, US | 2,419 (2024–2026) | [Apply](https://bingocareer.com/go/7458092?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
 | OCLC, INC | Software Engineer Intern | Dublin, OH / Hybrid +7 more | 49 (2024–2026) | [Apply](https://bingocareer.com/go/7451851?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
-| RAKUTEN USA, INC | Intern - Software Engineer, AI User Experience | WA-Bellevue | 19 (2024–2026) | [Apply](https://bingocareer.com/go/1352952?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
 | WAYMO LLC | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California, United States | 506 (2024–2026) | [Apply](https://bingocareer.com/go/7398498?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
 | ZALE DELAWARE, INC | Application Management Software Intern | Support Center - Akron, OH | 19 (2025–2026) | [Apply](https://bingocareer.com/go/5041850?utm_source=bingocareer&utm_medium=github) | 2026-12-09 |
 | JBT MAREL CORPORATION | Software/Controls Engineering Intern | US - Sandusky, OH | 10 (2025–2026) | [Apply](https://bingocareer.com/go/7302836?utm_source=bingocareer&utm_medium=github) | 2026-12-08 |
