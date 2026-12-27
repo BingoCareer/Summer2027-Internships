@@ -1,38 +1,23 @@
-# Summer 2027 software internships at employers with H-1B filings
+# Summer 2027 US Tech Internships for International Students
 
-Only US software internships for Summer 2027, at employers with certified H-1B filings.
-Postings whose description refuses sponsorship or requires US citizenship or a security
-clearance are left out. Not every internship is here: employers whose public job board we do
-not read are absent, not judged. Updated daily. Most postings leave within a day of their
-employer taking them down; some job boards are re-checked weekly, so a few can stay up to a
-week.
+Find software engineering, AI, data and other tech internships at US employers with **H-1B filing history**. We update the list daily and put the latest postings first.
 
-## How to read a row
+We filter out postings that explicitly rule out sponsorship or require US citizenship or a security clearance. **Past filings don’t guarantee sponsorship for a specific role.** Check the employer’s requirements before you apply.
 
-- **Company** is the legal employer name on the filings, not a brand.
-- **H-1B filings** is that legal employer's own certified count, with its first and last
-  decision year, never summed across a brand. It says the employer has certified H-1B
-  filings, and nothing about this internship: interns are not on H-1B.
-- **Location** shows one place; `+N more` counts the other places the same role is listed.
-- **Apply** goes through bingocareer.com, which forwards you to the employer's own page.
-- **Posted** is the employer's date, or the day we first saw the posting when it gives none.
+⭐ **Star this repo** to find it again tomorrow · [Explore more jobs on BingoCareer](https://bingocareer.com)
 
-## What counts
+<details>
+<summary>How we select internships and count H-1B filings</summary>
 
-- **Software internship.** The title says intern or internship as a whole word
-  ("International" does not count) and names software work: software, developer, SWE, SDE,
-  full-stack, front-end, back-end, DevOps, SRE, or a mobile, iOS, Android, platform, data or
-  machine learning engineer, among a few others. "Engineer" alone is not enough. A title with
-  senior, staff, lead, manager, director, PhD, II or the like is left out.
-- **Summer 2027.** A title naming another season and not summer is out; a title naming 2027
-  is in, any other year out. Otherwise the description decides: Summer 2027 in, a 2025 or 2026
-  season out. A posting that names no year is counted when first listed on or after
-  July 1, 2026, when Summer 2027 hiring opens.
+- **Coverage.** We track selected employer job boards. We look for internships in software engineering, AI and machine learning, data science, research, quantitative finance and security. We look for “intern” or “internship” in the title and filter out senior, management, PhD and postdoctoral roles. Automated filters can miss relevant roles or include unrelated ones.
+- **Dates.** We use the title and description to identify Summer 2027 roles. Some postings list only 2027 or omit the year. For roles without a stated year, we infer the season from a listing date on or after July 1, 2026. Confirm the dates on the employer’s page.
+- **H-1B filings.** We count certified Labor Condition Applications (LCAs) in US Department of Labor data for the legal employer shown in each row. The years show the first and last certification decisions in the data. We keep subsidiaries separate. These counts do not measure visa approvals. This list provides data only. Consult a qualified professional for legal advice.
+- **Location and date.** “+N more” counts additional locations for the same role. “Posted” shows the employer’s date when available. Otherwise, we show when we first saw the listing.
+- **Apply.** BingoCareer redirects you to the employer’s application page. Most closed roles disappear within a day. Some boards refresh weekly, so a closed role may remain here for up to a week.
 
-Filing counts come from U.S. Department of Labor H-1B LCA disclosure data. This is data, not
-legal advice.
+</details>
 
-Every open role with H-1B data, not only these internships: https://bingocareer.com
+## Latest internships
 
 <!-- TABLE_START -->
 Updated 2026-12-26 · 458 roles at 163 employers
