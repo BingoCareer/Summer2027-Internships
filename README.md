@@ -20,7 +20,7 @@ We filter out postings that explicitly rule out sponsorship or require US citize
 ## Latest internships
 
 <!-- TABLE_START -->
-Updated 2026-12-26 · 423 roles at 157 employers
+Updated 2026-12-27 · 423 roles at 157 employers
 
 🆕 first found in the last 2 days · ⏳ internship period inferred
 
