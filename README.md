@@ -20,12 +20,14 @@ We filter out postings that explicitly rule out sponsorship or require US citize
 ## Latest internships
 
 <!-- TABLE_START -->
-Updated 2026-12-28 · 423 roles at 157 employers
+Updated 2026-12-29 · 424 roles at 158 employers
 
 🆕 first found in the last 2 days · ⏳ internship period inferred
 
 | Company | Role | Location | H-1B filings | Apply | Posted |
 | --- | --- | --- | --- | --- | --- |
+| CODAL INC | 🆕 Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | 1 (2025) | [Apply](https://bingocareer.com/go/10000975?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
+| INTEL CORPORATION | 🆕 AI Software Engineering Summer Intern ⏳ | US, Arizona, Phoenix | 4,524 (2024–2026) | [Apply](https://bingocareer.com/go/10041898?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
 | BYTEDANCE INC | Software Engineer Project Intern (AI Agent Security)  - 2027 Start ⏳ | San Jose, California, United States of America | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/9272641?utm_source=bingocareer&utm_medium=github) | 2026-12-24 |
 | ADOBE INC | 2027 Intern - GTM AI Engineer Intern | San Jose | 2,171 (2024–2026) | [Apply](https://bingocareer.com/go/9317498?utm_source=bingocareer&utm_medium=github) | 2026-12-23 |
 | NEUROCRINE BIOSCIENCES, INC | Clinical Solutions Data Engineering Intern ⏳ | US CA San Diego | 26 (2024–2026) | [Apply](https://bingocareer.com/go/9179241?utm_source=bingocareer&utm_medium=github) | 2026-12-23 |
@@ -195,7 +197,6 @@ Updated 2026-12-28 · 423 roles at 157 employers
 | NOTION LABS, INC | Software Engineering Intern, Full Stack (Summer 2027) | San Francisco, California | 49 (2024–2026) | [Apply](https://bingocareer.com/go/3368017?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | NOTION LABS, INC | Software Engineering Intern, iOS (Summer 2027) | New York, New York | 49 (2024–2026) | [Apply](https://bingocareer.com/go/3368018?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | PARSPEC, INC | Applied AI Engineer Intern ⏳ | Hybrid - San Mateo, California | 5 (2025–2026) | [Apply](https://bingocareer.com/go/3394614?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
-| WAYMO LLC | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, California, USA | 506 (2024–2026) | [Apply](https://bingocareer.com/go/3408117?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | ZOOX, INC | Data Science Intern \[Summer 2027\] | Foster City, CA | 295 (2024–2026) | [Apply](https://bingocareer.com/go/9182066?utm_source=bingocareer&utm_medium=github) | 2026-11-06 |
 | ASM AMERICA INC | Intern, Product Intelligence Engineering (AI/ML) ⏳ | US \> Arizona \> Phoenix | 323 (2024–2026) | [Apply](https://bingocareer.com/go/8384752?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
 | PALANTIR TECHNOLOGIES INC | Software Engineer, Internship - Sovereign AI Systems ⏳ | New York, NY | 292 (2024–2026) | [Apply](https://bingocareer.com/go/3236618?utm_source=bingocareer&utm_medium=github) | 2026-11-05 |
