@@ -20,12 +20,15 @@ We filter out postings that explicitly rule out sponsorship or require US citize
 ## Latest internships
 
 <!-- TABLE_START -->
-Updated 2026-12-29 · 424 roles at 158 employers
+Updated 2026-12-30 · 426 roles at 159 employers
 
 🆕 first found in the last 2 days · ⏳ internship period inferred
 
 | Company | Role | Location | H-1B filings | Apply | Posted |
 | --- | --- | --- | --- | --- | --- |
+| GLYDWAYS, INC | 🆕 Autonomy Software Engineering Intern ⏳ | Remote | 15 (2024–2026) | [Apply](https://bingocareer.com/go/10103054?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
+| WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Embedded (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133484?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
+| WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Tooling (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133487?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
 | CODAL INC | 🆕 Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | 1 (2025) | [Apply](https://bingocareer.com/go/10000975?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
 | INTEL CORPORATION | 🆕 AI Software Engineering Summer Intern ⏳ | US, Arizona, Phoenix | 4,524 (2024–2026) | [Apply](https://bingocareer.com/go/10041898?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
 | BYTEDANCE INC | Software Engineer Project Intern (AI Agent Security)  - 2027 Start ⏳ | San Jose, California, United States of America | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/9272641?utm_source=bingocareer&utm_medium=github) | 2026-12-24 |
@@ -175,7 +178,6 @@ Updated 2026-12-29 · 424 roles at 158 employers
 | TIKTOK INC | Machine Learning Engineer Intern (Data-Global E-Commerce-Search) - 2027 Start ⏳ | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/4289907?utm_source=bingocareer&utm_medium=github) | 2026-11-13 |
 | TRACE3, LLC | Security Intern ⏳ | Irvine, CA, United States | 2 (2025) | [Apply](https://bingocareer.com/go/4281746?utm_source=bingocareer&utm_medium=github) | 2026-11-13 |
 | SHARKNINJA OPERATING LLC | Summer 2027: Data Science Intern (May to August) | Needham, MA, United States | 86 (2024–2026) | [Apply](https://bingocareer.com/go/8387639?utm_source=bingocareer&utm_medium=github) | 2026-11-12 |
-| TIKTOK INC | Software Engineer - Intern (TikTok Search) - 2027 Start ⏳ | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/4164451?utm_source=bingocareer&utm_medium=github) | 2026-11-12 |
 | ZOOX, INC | Data Scientist Intern \[Summer 2027\] | Foster City, CA | 295 (2024–2026) | [Apply](https://bingocareer.com/go/9182072?utm_source=bingocareer&utm_medium=github) | 2026-11-12 |
 | LIGHTMATTER, INC | IT and Security Intern – Summer 2027 | Boston, MA | 38 (2024–2026) | [Apply](https://bingocareer.com/go/4962730?utm_source=bingocareer&utm_medium=github) | 2026-11-11 |
 | MINITAB, LLC | Software Quality Engineer Intern ⏳ | State College, Pennsylvania, United States | 2 (2026) | [Apply](https://bingocareer.com/go/3991456?utm_source=bingocareer&utm_medium=github) | 2026-11-11 |
