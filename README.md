@@ -20,17 +20,19 @@ We filter out postings that explicitly rule out sponsorship or require US citize
 ## Latest internships
 
 <!-- TABLE_START -->
-Updated 2026-12-30 · 426 roles at 159 employers
+Updated 2026-12-31 · 424 roles at 159 employers
 
 🆕 first found in the last 2 days · ⏳ internship period inferred
 
 | Company | Role | Location | H-1B filings | Apply | Posted |
 | --- | --- | --- | --- | --- | --- |
+| WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Full Stack (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10237525?utm_source=bingocareer&utm_medium=github) | 2026-12-30 |
+| COPART, INC | Software Engineering Intern ⏳ | Dallas, TX - Headquarters +8 more | 153 (2024–2026) | [Apply](https://bingocareer.com/go/10170192?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
 | GLYDWAYS, INC | 🆕 Autonomy Software Engineering Intern ⏳ | Remote | 15 (2024–2026) | [Apply](https://bingocareer.com/go/10103054?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
 | WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Embedded (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133484?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
 | WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Tooling (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133487?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
-| CODAL INC | 🆕 Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | 1 (2025) | [Apply](https://bingocareer.com/go/10000975?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
-| INTEL CORPORATION | 🆕 AI Software Engineering Summer Intern ⏳ | US, Arizona, Phoenix | 4,524 (2024–2026) | [Apply](https://bingocareer.com/go/10041898?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
+| CODAL INC | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | 1 (2025) | [Apply](https://bingocareer.com/go/10000975?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
+| INTEL CORPORATION | AI Software Engineering Summer Intern ⏳ | US, Arizona, Phoenix | 4,524 (2024–2026) | [Apply](https://bingocareer.com/go/10041898?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
 | BYTEDANCE INC | Software Engineer Project Intern (AI Agent Security)  - 2027 Start ⏳ | San Jose, California, United States of America | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/9272641?utm_source=bingocareer&utm_medium=github) | 2026-12-24 |
 | ADOBE INC | 2027 Intern - GTM AI Engineer Intern | San Jose | 2,171 (2024–2026) | [Apply](https://bingocareer.com/go/9317498?utm_source=bingocareer&utm_medium=github) | 2026-12-23 |
 | NEUROCRINE BIOSCIENCES, INC | Clinical Solutions Data Engineering Intern ⏳ | US CA San Diego | 26 (2024–2026) | [Apply](https://bingocareer.com/go/9179241?utm_source=bingocareer&utm_medium=github) | 2026-12-23 |
@@ -41,7 +43,6 @@ Updated 2026-12-30 · 426 roles at 159 employers
 | T-MOBILE USA, INC | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | 781 (2024–2026) | [Apply](https://bingocareer.com/go/9155307?utm_source=bingocareer&utm_medium=github) | 2026-12-22 |
 | ASML US, LP | Internship - Software Engineer ⏳ | Wilton, CT, USA +1 more | 666 (2024–2026) | [Apply](https://bingocareer.com/go/8979818?utm_source=bingocareer&utm_medium=github) | 2026-12-21 |
 | CISCO SYSTEMS, INC | Site Reliability Engineer I (Intern) - United States ⏳ | RTP, North Carolina, US | 2,419 (2024–2026) | [Apply](https://bingocareer.com/go/9015003?utm_source=bingocareer&utm_medium=github) | 2026-12-21 |
-| COPART, INC | Software Engineering Intern ⏳ | Dallas, TX - Headquarters +7 more | 153 (2024–2026) | [Apply](https://bingocareer.com/go/9023158?utm_source=bingocareer&utm_medium=github) | 2026-12-21 |
 | KLA CORPORATION | Software Intern ⏳ | Milpitas, CA | 631 (2024–2026) | [Apply](https://bingocareer.com/go/2463907?utm_source=bingocareer&utm_medium=github) | 2026-12-21 |
 | KODIAK ROBOTICS, INC | Software Internships - General Application ⏳ | Mountain View, CA | 37 (2024–2026) | [Apply](https://bingocareer.com/go/8960231?utm_source=bingocareer&utm_medium=github) | 2026-12-21 |
 | NVIDIA CORPORATION | Treasury Accounting AI Solution Engineer Intern - Summer 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/9013482?utm_source=bingocareer&utm_medium=github) | 2026-12-21 |
@@ -399,9 +400,6 @@ Updated 2026-12-30 · 426 roles at 159 employers
 | DOORDASH, INC | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | 909 (2024–2026) | [Apply](https://bingocareer.com/go/8384441?utm_source=bingocareer&utm_medium=github) | 2026-09-14 |
 | FIGMA, INC | Software Engineer Intern (Summer 2027) | San Francisco, CA • New York, NY | 108 (2024–2026) | [Apply](https://bingocareer.com/go/59500?utm_source=bingocareer&utm_medium=github) | 2026-09-14 |
 | SINGLESTORE INC | Software Engineer Intern- Engine-2027 ⏳ | United States | 16 (2025–2026) | [Apply](https://bingocareer.com/go/8390830?utm_source=bingocareer&utm_medium=github) | 2026-09-14 |
-| DV TRADING LLC | Quantitative Research Intern - Summer 2027 (DV Equities) | New York | 2 (2026) | [Apply](https://bingocareer.com/go/652689?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
-| DV TRADING LLC | Quantitative Trading Intern - Summer 2027 (DV Equities) | New York | 2 (2026) | [Apply](https://bingocareer.com/go/652692?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
-| DV TRADING LLC | Software Developer Intern - Summer 2027 (DV Equities) | New York | 2 (2026) | [Apply](https://bingocareer.com/go/652702?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | LYFT, INC | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY +1 more | 209 (2024–2026) | [Apply](https://bingocareer.com/go/32601?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | VEEAM SOFTWARE CORPORATION | AI/ML Intern Summer 2027 | San Jose, CA, USA | 6 (2025–2026) | [Apply](https://bingocareer.com/go/223334?utm_source=bingocareer&utm_medium=github) | 2026-09-11 |
 | AMBARELLA CORP | Software Architecture Engineer Intern ⏳ | US Headquarters | 44 (2024–2026) | [Apply](https://bingocareer.com/go/9038264?utm_source=bingocareer&utm_medium=github) | 2026-09-10 |
