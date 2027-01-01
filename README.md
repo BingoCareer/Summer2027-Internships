@@ -20,17 +20,18 @@ We filter out postings that explicitly rule out sponsorship or require US citize
 ## Latest internships
 
 <!-- TABLE_START -->
-Updated 2026-12-31 · 424 roles at 159 employers
+Updated 2027-01-01 · 423 roles at 158 employers
 
 🆕 first found in the last 2 days · ⏳ internship period inferred
 
 | Company | Role | Location | H-1B filings | Apply | Posted |
 | --- | --- | --- | --- | --- | --- |
+| NURO, INC | 🆕 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | 88 (2024–2026) | [Apply](https://bingocareer.com/go/10296313?utm_source=bingocareer&utm_medium=github) | 2026-12-30 |
 | WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Full Stack (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10237525?utm_source=bingocareer&utm_medium=github) | 2026-12-30 |
-| COPART, INC | Software Engineering Intern ⏳ | Dallas, TX - Headquarters +8 more | 153 (2024–2026) | [Apply](https://bingocareer.com/go/10170192?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
-| GLYDWAYS, INC | 🆕 Autonomy Software Engineering Intern ⏳ | Remote | 15 (2024–2026) | [Apply](https://bingocareer.com/go/10103054?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
-| WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Embedded (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133484?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
-| WOVEN BY TOYOTA, U.S., INC | 🆕 Software Engineer, Tooling (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133487?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
+| COPART, INC | Software Engineering Intern ⏳ | Dallas, TX - Headquarters +7 more | 153 (2024–2026) | [Apply](https://bingocareer.com/go/10170192?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
+| GLYDWAYS, INC | Autonomy Software Engineering Intern ⏳ | Remote | 15 (2024–2026) | [Apply](https://bingocareer.com/go/10103054?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
+| WOVEN BY TOYOTA, U.S., INC | Software Engineer, Embedded (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133484?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
+| WOVEN BY TOYOTA, U.S., INC | Software Engineer, Tooling (Internship) ⏳ | Ann Arbor, MI | 106 (2024–2026) | [Apply](https://bingocareer.com/go/10133487?utm_source=bingocareer&utm_medium=github) | 2026-12-29 |
 | CODAL INC | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | 1 (2025) | [Apply](https://bingocareer.com/go/10000975?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
 | INTEL CORPORATION | AI Software Engineering Summer Intern ⏳ | US, Arizona, Phoenix | 4,524 (2024–2026) | [Apply](https://bingocareer.com/go/10041898?utm_source=bingocareer&utm_medium=github) | 2026-12-28 |
 | BYTEDANCE INC | Software Engineer Project Intern (AI Agent Security)  - 2027 Start ⏳ | San Jose, California, United States of America | 1,806 (2024–2026) | [Apply](https://bingocareer.com/go/9272641?utm_source=bingocareer&utm_medium=github) | 2026-12-24 |
@@ -72,7 +73,6 @@ Updated 2026-12-31 · 424 roles at 159 employers
 | NVIDIA CORPORATION | Developer Relations Intern, Physical AI - Summer 2027 | US, CA, Santa Clara | 4,234 (2024–2026) | [Apply](https://bingocareer.com/go/8177879?utm_source=bingocareer&utm_medium=github) | 2026-12-15 |
 | TWITCH INTERACTIVE, INC | Software Engineering Intern ⏳ | US, CA, San Francisco +14 more | 99 (2024–2026) | [Apply](https://bingocareer.com/go/8162721?utm_source=bingocareer&utm_medium=github) | 2026-12-15 |
 | WOVEN BY TOYOTA, U.S., INC | Machine Learning Platform Engineer (Internship) ⏳ | Palo Alto, CA | 106 (2024–2026) | [Apply](https://bingocareer.com/go/8380219?utm_source=bingocareer&utm_medium=github) | 2026-12-15 |
-| CROWE, LLP | Data Analytics Developer Intern ⏳ | Chicago IL USA | 119 (2024–2026) | [Apply](https://bingocareer.com/go/9023249?utm_source=bingocareer&utm_medium=github) | 2026-12-14 |
 | SKYDIO, INC | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States | 54 (2024–2026) | [Apply](https://bingocareer.com/go/7970539?utm_source=bingocareer&utm_medium=github) | 2026-12-14 |
 | SNAP INC | Machine Learning Engineer Intern, Summer 2027 | Los Angeles, California | 571 (2024–2026) | [Apply](https://bingocareer.com/go/7181679?utm_source=bingocareer&utm_medium=github) | 2026-12-14 |
 | GENERAL MOTORS | 2027 Summer Intern – Software Engineer, AV/AI Platform | GM Automation - Sunnyvale - GM Automation - Sunnyvale | 1,383 (2024–2026) | [Apply](https://bingocareer.com/go/120343?utm_source=bingocareer&utm_medium=github) | 2026-12-13 |
@@ -114,7 +114,6 @@ Updated 2026-12-31 · 424 roles at 159 employers
 | GOFUNDME, INC | Software Engineer Intern, Summer 2027 | San Francisco, CA | 31 (2024–2026) | [Apply](https://bingocareer.com/go/6657467?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
 | GRANITE CONSTRUCTION COMPANY | People Analytics Intern (Data Engineering) ⏳ | Watsonville, California | 11 (2024–2026) | [Apply](https://bingocareer.com/go/6622739?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
 | PODIUM CORPORATION, INC | Software Engineering Intern | Lehi, Utah | 1 (2024) | [Apply](https://bingocareer.com/go/6565319?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
-| PREMIER BANKCARD LLC | PREMIER Software Development Internship ⏳ | Sioux Falls, SD | 16 (2025–2026) | [Apply](https://bingocareer.com/go/6575967?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
 | TIKTOK INC | AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start ⏳ | San Jose, California, United States of America | 1,293 (2024–2026) | [Apply](https://bingocareer.com/go/6456842?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
 | USABLE MUTUAL INSURANCE COMPANY | Data Integration Developer Intern ⏳ | Little Rock, AR | 9 (2024–2026) | [Apply](https://bingocareer.com/go/6621121?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
 | USABLE MUTUAL INSURANCE COMPANY | Enterprise System Team Developer Intern ⏳ | Little Rock, AR | 9 (2024–2026) | [Apply](https://bingocareer.com/go/6621120?utm_source=bingocareer&utm_medium=github) | 2026-12-02 |
